@@ -1,0 +1,124 @@
+/**footer-start**/
+.footer-wrapper{
+    background-image: url(../images/Home/leading-logo-design-company-in-coimbatore.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+}
+.footer-menu {
+    text-align: center;
+}
+.footer-menu h3{
+    color:#fff;
+}
+.footer-menu a{
+    padding-top:15px;
+    color: #989898;
+}
+.footer-menu i{
+    color:#FF5A01;
+    font-size: 25px;
+}
+.footer-social-menu{
+    padding-top: 30px;
+}
+.footer-social-menu ul{
+    margin: 0 auto;
+    max-width: 20%;
+}
+.footer-social-menu li{
+    padding-right:25px;
+}
+.footer-social-menu li a i{
+    font-size: 20px;
+    color:#fff;
+}
+.end-content{
+    background-color: #000;
+}
+.end-content h2, ul li a{
+    color:#DEDEDE;
+    font-weight: 300;
+}
+.end-content ul{
+    display: flex;
+    justify-content: end;
+}
+.end-content ul li{
+    padding-right:20px;
+}
+.footer-wrapper .contact h3{
+    color: #fff;
+}
+.contact i{
+    color: #FF5A01;
+}
+
+.contact a{
+    color: #989898;
+}
+
+
+/**footer-end**/
+@media(max-width:1500px){
+    
+    
+}
+@media(max-width:1200px){
+    .end-content{
+        text-align: center;
+    }
+    .end-content ul{
+        justify-content: center;
+        padding-top:1rem;
+    }
+    .end-content h2, ul li a{
+        font-size:12px;
+    }
+    .end-content ul li {
+        padding-right: 15px;
+    }
+
+}
+
+@media(max-width:768px){
+    .logo-wrapper{
+        text-align: center;
+    }
+    .footer-menu{
+        margin-top:2rem;
+    }
+    .footer-social-menu ul{
+        justify-content: center!important;
+    }
+
+    .end-content h2{
+        font-size:12px;
+        line-height: 1.3;
+    }
+    .end-content ul {
+        display:none;
+    }
+    .footer-social-menu{
+        float:none;
+    }
+    .footer-menu {
+        margin-top: 0rem;
+    }
+    .footer-social-menu{
+        padding-top:20px!important;
+        padding-bottom:20px!important;
+    }
+    .footer-social-menu ul{
+        justify-content: center!important;
+    }
+
+
+}
+
+@media(max-width:768px){
+    .contact{
+        padding-top: 10px!important;
+    }
+
+}

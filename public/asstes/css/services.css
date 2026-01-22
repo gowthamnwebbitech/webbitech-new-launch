@@ -1,0 +1,135 @@
+.Maestro-content span {
+    color: #fff;
+}
+
+.Maestro-content h2 {
+    padding-top: 15px;
+}
+
+.Maestro-content p {
+    color: #DDD;
+    font-weight: 200;
+    padding-top: 15px;
+    font-family: Lato;
+}
+
+.Maestro-content ul i {
+    padding-right: 15px;
+    color: #fff;
+}
+
+.Maestro-content li {
+    color: #fff;
+    padding-top: 20px;
+}
+
+.Maestro-content button {
+    padding-top: 15px;
+}
+
+.testimonials-heading span {
+    color: #00AFF0;
+}
+
+.testimonials-heading h1 {
+    padding-top: 20px;
+}
+
+.testimonials-box {
+    border-radius: 6px 0px 0px 0px;
+    border: 1px solid #F3D1BF;
+    background: #FFF;
+    box-shadow: 0px 32px 64px 0px rgba(57, 20, 0, 0.04);
+    padding: 20px;
+}
+
+.testimonials-box ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    padding-inline-start: 0;
+
+}
+
+.testimonials-box li {
+    padding-right: 20px;
+}
+
+.testimonials-box li i {
+    color: #F6D021;
+    font-size: 30px;
+}
+
+.testimonials-box p {
+    color: #858585;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 28px;
+    /* 175% */
+    text-align: left;
+}
+
+.client-profile {
+    display: flex;
+    align-items: center;
+}
+
+.client-profile h2 {
+    color: #1E1E1E;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.client-profile p {
+    color: #393939;
+    font-size: 14px;
+    font-weight: 400;
+}
+.test-space{
+    padding-left:0!important;
+    padding-right:0!important;
+}
+
+
+.testimonials-box:hover{
+    transform: scale(1.10);
+}
+
+.service-carousel .carousel-control-prev-icon{
+    background-image: url(../images/Service/roundright.webp)!important;
+}
+.service-carousel .carousel-control-next-icon{
+    background-image: url(../images/Service/roundleft.webp)!important;
+}
+.service-carousel .carousel-control-prev {
+    left: 20rem!important;
+    top: 30rem!important;
+}
+.service-carousel .carousel-control-next {
+    right: 25rem!important;
+    top: 30rem!important;
+}
+.service-carousel .carousel-control-next-icon, .service-carousel .carousel-control-prev-icon {
+    width: 50px!important;
+    height: 50px!important;
+    background: 100% no-repeat;
+}
+.work-wrapper{
+    background-image: url(../images/Service/work-bg.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.work-img{
+    padding-top: 20px;
+}
+
+.work-wrapper h1{
+    font-size: 35px;
+    color: #fff;
+    font-weight: 300;
+}
+.work-button{
+    background-color: transparent!important;
+    color: #fff!important;
+}

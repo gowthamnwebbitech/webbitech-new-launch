@@ -1,0 +1,33 @@
+.webdevelopment-left .accordion .card{
+    background-color: #E8F9FF;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+.help-box button{
+    margin-top: 10px;
+    color: #FF5A01;
+    background-color: #fff;
+}
+.nav-pills .nav-link {
+    background: #E8F9FF;
+}
+.nav span{
+    color: #000;
+}
+.nav-link:hover{
+    background-color: #E8F9FF;
+}
+.help-box{
+    position: relative;
+}
+.help-content{
+    position: absolute;
+    top: 40px;
+}
+.help-content h1{
+    font-size: 26px;
+    color: #fff;
+    max-width: 65%;
+    padding-top: 20px;
+    margin: 0 auto;
+}

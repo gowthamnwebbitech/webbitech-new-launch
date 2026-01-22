@@ -1,0 +1,90 @@
+.request-form {
+    border-radius: 6px;
+    border: 0.5px solid #00AFEF;
+    background: #FFF;
+    padding: 25px;
+}
+
+.request-form span {
+    color: #00AFF0;
+}
+
+.request-form h1 {
+    padding-top: 15px;
+    font-size: 30px;
+}
+
+.form-group {
+    padding-top: 15px;
+}
+
+.faq-question h1 {
+    padding-top: 15px;
+    max-width: 70%;
+}
+
+.faq-question p {
+    color: #5B5B5B;
+    padding-top: 15px;
+}
+
+.faq-question a {
+    color: #FF5A01;
+    font-size: 20px;
+}
+
+.logo-design p {
+    text-align: justify;
+    color: #5B5B5B;
+    padding-top: 15px;
+}
+
+.logo-heading span {
+    color: #00AFF0;
+}
+
+.logo-heading h1 {
+    padding-top: 15px;
+}
+
+.icons-wrapper {
+    background-image: url(../images/Service/Logodesign/logo-bg.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.icons-heading span {
+    color: #00AFF0;
+}
+
+.icons-heading h1 {
+    padding-top: 15px;
+    color: #fff;
+}
+
+.logo-box {
+    border: 1px solid #00AFF0;
+    background: #fff;
+    border-radius: 10px;
+    height: 250px;
+    margin-bottom:1rem;
+}
+
+.logo-box h2 {
+    background: #262626;
+    padding: 20px;
+    color: #fff;
+    font-weight: 600;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.logo-box p {
+    color: #858585;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    padding:1rem
+}

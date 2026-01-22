@@ -1,0 +1,41 @@
+.form-wrapper {
+    background-image: url(../images/Service/form-bg.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    padding: 30px;
+}
+.form-group label{
+    color: #fff;
+}
+.form-content p{
+    color: #5B5B5B;
+}
+.request-content span{
+    color: #00AFF0;
+}
+.matrimony-contents p{
+    padding-top: 15px;
+    color: #5B5B5B;
+}
+
+/* .module-wrapper{
+    border: 1px solid #FF5A01;
+    height: 600px;
+    border-radius: 10px 10px 0px 0px;
+    box-shadow: 0px 32px 64px 0px rgba(57, 20, 0, 0.04);
+    padding: 30px;
+} */
+.module-wrapper h4{
+font-weight: 600;
+}
+.matrimony-types ul{
+    padding-inline-start: 0!important;
+}
+.matrimony-types li {
+    padding-top:15px;
+}
+.matrimony-types li img {
+    padding-right:15px;
+}

@@ -1,0 +1,162 @@
+/**aboutus-mainsection-start**/
+
+.aboutus-wrapper{
+    background-image: url(../images/Aboutus/banner-bg.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.aboutus-content h1{
+    color: #fff;
+    padding-top: 10px;
+}
+.aboutus-content p{
+    color: #fff;
+    padding-top: 10px;
+    max-width: 34%;
+    margin: 0 auto;
+}
+
+.aboutus-content button{
+    margin-top: 25px;
+}
+
+.aboutus-content img{
+    padding-top: 15px;
+}
+
+/**aboutus-mainsection-end**/
+
+/**webbitech-section-start**/
+
+.webbitech-content h1{
+    font-size: 30px;
+}
+.webbitech-content p{
+    padding-top: 10px;
+    color: #5B5B5B;
+    text-align: justify;
+    letter-spacing: 0.5px;
+}
+.webbitech-wrapper .banner-button{
+    color: #000;
+}
+.webbitech-wrapper .banner-button button{
+    color: #000;
+    background: transparent;
+    border: 1px solid #000;
+}
+
+/**webbitech-section-end**/
+
+
+/**mission-section-start**/
+
+.mission-content h2{
+    font-size: 35px;
+    color: #000;
+    font-weight: 700;
+}
+.mission-content p{
+    padding-top: 10px;
+    color: #5B5B5B;
+    text-align: justify;
+    letter-spacing: 0.5px;
+}
+
+/**mission-section-end**/
+
+/**team-section-start**/
+
+.team-heading span{
+    color: #00AFF0;
+}
+
+.talent-member h2{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.team-heading p{
+    color: #858585;
+    max-width: 92%;
+    margin: 0 auto;
+}
+
+.talent-member p{
+    color: #525252;
+}
+
+.talent-social li a i{
+    font-size: 30px;
+    color: #000;
+}
+.talent-social li{
+    padding-right: 20px;
+}
+
+/**team-section-end**/
+
+
+@media(max-width:1440px){
+    .aboutus-content p {
+        max-width: 60%;
+    }
+    .webbitech-content p{
+        font-size: 16px;
+    }
+    .webbitech-content h1{
+        font-size: 26px;
+    }
+    .choose-content p{
+        font-size: 14px;
+    }
+}
+@media(max-width:992px){
+    .aboutus-content p {
+        max-width: 80%;
+    }
+    .steps-box{
+        margin-bottom:2rem;
+    }
+    .webbitech-content h1 {
+        font-size: 20px;
+    }
+    .choose-content h1 {
+        font-size: 20px;
+    }
+    .steps-content h1 {
+        font-size: 24px!important;
+    }
+    .steps-box h2 {
+        font-size: 18px!important;
+        padding-top: 5px!important;
+    }
+    .mission-content h2 {
+        font-size: 20px;
+    }
+    .mission-wrapper{
+        text-align: center;
+    }
+}
+
+@media(max-width:768px){
+    .step-wrapper{
+        text-align: center;
+    }
+    .count{
+        margin:0 auto;
+    }
+
+}
+@media(max-width:577px){
+    .aboutus-content p {
+        max-width: 100%;
+    }
+    .choose-content p {
+        max-width: 100%!important;
+    }
+    .webbitech-wrapper{
+        text-align: center;
+    }
+}

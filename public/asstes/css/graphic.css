@@ -1,0 +1,94 @@
+.pbminfotech-servicebox-style-2 .pbminfotech-item-thumbnail-inner {
+    padding: 13px;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-item-thumbnail-inner img {
+    border-radius: 8px;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-item-thumbnail, .pbminfotech-servicebox-style-2 .pbminfotech-item-thumbnail-inner {
+    display: block;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-content {
+    position: relative;
+    z-index: 1;
+}
+.pbminfotech-servicebox-style-2 .pbmit-ihbox-icon img{
+	width: 38px;
+}
+.pbminfotech-servicebox-style-2 .pbmit-ihbox-icon {
+    height: 80px;
+    width: 80px;
+    font-size: 40px;
+    line-height: 80px;
+    border-radius: 50%;
+    text-align: center;
+    color: #fff;
+    position: absolute;
+    top: -55px;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.16);
+    background-color: #02afef;
+}
+.pbminfotech-servicebox-style-2 .pbmit-ihbox-icon {
+    transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-des {
+    padding: 50px 30px 30px;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-des h3 {
+    font-size: 22px;
+    line-height: 34px;
+    margin-top: 0;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link {
+    margin-top: 30px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link a {
+    width: 100%;
+    padding: 17px 30px;
+    font-size: 13px;
+    display: inline-block;
+    border-radius: 6px;
+    line-height: normal;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link a span {
+    position: relative;
+    padding-right: 12px;
+    display: inline-block;
+    line-height: normal;
+	color: #010f2e;
+    /* font-family: "Roboto", Arial, Helvetica, sans-serif; */
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link a:hover {
+    background-color: #02afef;
+    color: #fff;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link a:hover span{
+
+    color: #fff;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link a:hover i{
+
+    color: #fff;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-box-link a i{
+	color: #010f2e;
+}
+.graphicDesign{
+	background: #f5f8fb;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-item-thumbnail-inner {
+    padding: 13px;
+}
+.pbminfotech-servicebox-style-2 .pbminfotech-item-thumbnail-inner img {
+    border-radius: 8px;
+}

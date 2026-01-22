@@ -1,0 +1,52 @@
+.seo-content h1{
+    font-size: 30px;
+    padding-top: 15px;
+}
+.seo-content p{
+    padding-top: 15px;
+    color: #5B5B5B;
+}
+.module-wrapper{
+    background-color: #F5F5F5;
+}
+
+.module-content h1{
+    font-size: 30px;
+    padding-top: 15px;
+}
+.module-content p{
+    padding-top: 15px;
+}
+
+/**request-section-start**/
+
+.request-content span{
+    color: #00AFF0;
+}
+
+
+.request-content h1{
+    font-size: 32px;
+    padding-top: 15px;
+}
+.request-content p{
+    padding-top: 15px;
+    color: #5B5B5B;
+    text-align: justify;
+}
+.request-content img{
+    padding-top: 15px;
+}
+.form-wrapper {
+    background-color: #00AFEF;
+    border-radius: 15px;
+    padding: 30px;
+}
+.form-group label{
+    color: #fff;
+}
+.form-group input{
+    color: #A9A9A9;
+}
+
+/**request-section-end**/
