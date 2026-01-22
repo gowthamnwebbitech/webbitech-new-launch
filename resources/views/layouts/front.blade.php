@@ -115,7 +115,7 @@
     </script>
 
     <script type="application/ld+json">{
-    "@context": "http://schema.org/",
+    "@context": "http://schema.org",
     "@type": "WebSite",
     "url": " https://webbitech.com/",
     "potentialAction": {
@@ -126,31 +126,47 @@
 }
 </script>
 
-    <script type="application/ld+json">{
-    "@context": "http://schema.org",
-    "@type": "LocalBusiness",
-    "name": "webbitech",
-    "description": "The best business solution partner who providing web development applications,mobile applications,e-commerce website and versatile in digital marketing.",
-    "image": {
-        "@type": "ImageObject",
-        "url": null,
-        "height": 0,
-        "width": 0
-    },
-    "priceRange": "",
-    "telephone": "+91 9789239293",
-    "address": " 13/1b, Brooke Bond Layout, Krishnasamy Mudaliar Road, Coimbatore - 641002.",
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "226"
-    }
-}</script>
+
+    <script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Product",
+  "name": " Best Award Winning Website Design and Web Development Company",
+  "image": "https://webbitech.com/public/asstes/images/webimages/webbitech-logo.svg",
+  "description": " Webbitech Best award-winning website design and web development company delivering professional, affordable websites including web design, web development, SEO services, Digital Marketing and software development. Operating for 15+ years, we have worked on more than 1500+ projects.",
+  "sku": "NIL",
+  "mpn": "NIL",
+  "brand": {
+        "@type": "Brand",
+        "name":"Webbitech"
+  },
+  "logo": "https://webbitech.com/public/asstes/images/webimages/webbitech-logo.svg",
+  "category": "Website Design and Web Development",
+  "review": {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "4.9",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Ranjith Kumar"
+        }
+      },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "520"
+  }
+  
+}
+ </script>
+
+
 
     {{-- Schema --}}
-   @yield('schemafaq')
+    @yield('schemafaq')
 
 
 

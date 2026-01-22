@@ -81,26 +81,29 @@
         text-decoration: none;
     }
 
-.wb-btn-wh {
-    background: #25D366; /* Accessible */
-    color: #fff;
-}
+    .wb-btn-wh {
+        background: #25D366;
+        /* Accessible */
+        color: #fff;
+    }
 
-.wb-btn-wh:hover {
-    background: #128C7E;
-    transform: translateY(-2px);
-}
+    .wb-btn-wh:hover {
+        background: #128C7E;
+        transform: translateY(-2px);
+    }
 
-/* Updated Call Button for proper contrast */
-.wb-btn-call {
-    background: #C24A00; /* FIXED contrast */
-    color: #fff;
-}
+    /* Updated Call Button for proper contrast */
+    .wb-btn-call {
+        background: #C24A00;
+        /* FIXED contrast */
+        color: #fff;
+    }
 
-.wb-btn-call:hover {
-    background: #9E3D00; /* FIXED contrast */
-    transform: translateY(-2px);
-}
+    .wb-btn-call:hover {
+        background: #9E3D00;
+        /* FIXED contrast */
+        transform: translateY(-2px);
+    }
 
     /* Badge */
     .wb-icon-badge {
@@ -127,25 +130,25 @@
 --- NEW/MODIFIED CARD STYLES
 -------------------------------------------
 */
-.wb-side-card {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-radius: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+    .wb-side-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
 
-    /* CLS FIX */
-    width: 390px;
-    height: 370px;
-    flex-shrink: 0;
+        /* CLS FIX */
+        width: 390px;
+        height: 400px;
+        flex-shrink: 0;
 
-    padding: 20px;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+        padding: 20px;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
 
 
@@ -243,7 +246,7 @@
         .wb-side-card {
             width: 360px;
             padding: 25px;
-            min-height: 380px;
+            min-height: 500px;
         }
     }
 
@@ -269,7 +272,7 @@
         .wb-side-card {
             width: 300px;
             padding: 30px;
-            min-height: 350px;
+            min-height: 500px;
         }
     }
 
@@ -312,7 +315,7 @@
             max-width: 100%;
             padding: 30px;
             display: flex !important;
-            min-height: 380px;
+            min-height: 500px;
             margin-top: 60px;
         }
 
@@ -342,7 +345,7 @@
         .wb-side-card {
             margin-top: 50px;
             padding: 25px;
-            min-height: 350px;
+            min-height: 500px;
         }
 
         .wb-hero-wrap,
@@ -355,16 +358,14 @@
 
 <section class="wb-hero-sec">
 
-      <!-- Hidden LCP image (fixes LCP without affecting layout) -->
-    <img 
-        src="/images/Home/mainbannerblack.png"
-        alt=""
-        class="lcp-preload-img"
-        fetchpriority="high"
-        decoding="async"
-    />
+    <picture>
+        <source srcset="/images/Home/mainbannerblack.webp" type="image/webp">
+        <img src="/images/Home/mainbannerblack.webp" width="1920" height="900" fetchpriority="high" decoding="async"
+            alt="" class="lcp-preload-img" />
+    </picture>
 
-    
+
+
     <div class="container">
         <div class="row align-items-center justify-space-between">
 
@@ -401,16 +402,16 @@
 </section>
 
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-  document.querySelectorAll("img").forEach(img => {
-    if (!img.getAttribute("width") || !img.getAttribute("height")) {
-      img.onload = () => {
-        img.setAttribute("width", img.naturalWidth);
-        img.setAttribute("height", img.naturalHeight);
-      };
-    }
-  });
-});
+    document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("img").forEach(img => {
+            if (!img.getAttribute("width") || !img.getAttribute("height")) {
+                img.onload = () => {
+                    img.setAttribute("width", img.naturalWidth);
+                    img.setAttribute("height", img.naturalHeight);
+                };
+            }
+        });
+    });
 </script>
 <script>
     /* Eye movement */

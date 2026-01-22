@@ -1,3 +1,4 @@
+
 @section('schemafaq')
     <script type="application/ld+json">
     {

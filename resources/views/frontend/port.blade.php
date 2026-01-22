@@ -15,7 +15,7 @@
         .portfolio-section {
             position: relative;
             padding: 100px 20px;
-            background: url("<?php echo url(''); ?>/public/asstes/images/Home/mainbannerblack.png") center center / cover no-repeat !important;
+            background: url("<?php echo url(''); ?>/public/asstes/images/Home/mainbannerblack.webp") center center / cover no-repeat !important;
             overflow: hidden;
             z-index: 1;
         }

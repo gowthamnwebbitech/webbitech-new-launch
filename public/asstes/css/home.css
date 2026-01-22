@@ -2,7 +2,7 @@
 .main-wrapper {
     /* background-image: url(../images/webimages/bg-banner-set.webp) !important; */
     /* background-image: url(../images/Home/homemainbg.png) !important; */
-    background-image: url(../images/Home/mainbannerblack.png) !important;
+    background-image: url(../images/Home/mainbannerblack.webp) !important;
 
     background-size: 100% 100%;
     background-position: center;
@@ -13,7 +13,7 @@
 /* ================= HERO SECTION ================= */
 .wb-hero-sec {
     padding: 110px 20px;
-    background-image: url("../images/Home/mainbannerblack.png");
+    background-image: url("../images/Home/mainbannerblack.webp");
     background-size: cover;
     background-position: center;
     min-height: 100vh;
